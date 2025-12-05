@@ -1,0 +1,30 @@
+<div class="menu-container">
+
+    
+
+<a routerLink="/">Home</a>
+<a routerLink="/Header">Header</a>
+<a routerLink="/firebase">Firebase</a>
+<p>menu works!</p>
+
+</div>
+
+
+
+
+
+
+<nav class="navbar">
+    <div class="logo">Tienda TecnoStore</div>
+
+
+    <div class="hamburger" (click)="toggleMenu()">
+    ☰
+    </div>
+
+    
+    <ul [class.active]="menuAbierto">
+    <li><a routerLink="" (click)="cerrarMenu()">Inicio</a></li>
+    <li><a routerLink="firebase" (click)="cerrarMenu()">Firebase</a></li>
+    </ul>
+</nav>

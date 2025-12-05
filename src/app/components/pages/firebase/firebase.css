@@ -1,0 +1,16 @@
+
+table {
+    background-color: bisque;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px;
+}
+
+th {
+    background-color: #006600;
+    color: white;
+}
+@media screen and (max-width: 600px){
+    header {
+        font-size: 20px;
+    }
+}

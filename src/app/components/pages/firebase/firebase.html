@@ -1,0 +1,21 @@
+<app-header></app-header>
+<app-menu></app-menu>
+<p>firebase works!</p>
+<table>
+    <tr>
+        <th>Correo </th>
+        <th>Direccion</th>
+        <th>Nombre </th>
+        <th>Productos</th>
+    </tr>
+    @for (row of dataFirebase; track $index){
+    <tr>
+        <td>{{dataFirebase[$index].email}}</td>
+        <td>{{dataFirebase[$index].direccion}}</td>
+        <td>{{dataFirebase[$index].nombre}}</td>
+        <td>{{dataFirebase[$index].productos}}</td>
+    }
+
+</table>
+
+<app-footer></app-footer>
