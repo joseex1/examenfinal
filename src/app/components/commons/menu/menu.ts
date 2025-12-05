@@ -21,10 +21,9 @@ export class Menu {
     this.menuAbierto = false;
   }
 
+toggleTheme() {
+  document.body.classList.toggle('dark-mode');
+}}
 
 
-  toggleDarkMode() {
-    this.modoOscuro = !this.modoOscuro;
-  }
 
-}
